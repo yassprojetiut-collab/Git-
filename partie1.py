@@ -24,3 +24,27 @@ plt.show()
 n = 2.7
 f_n = f(n)
 print(f"f({n}) = {f_n}")
+
+
+
+
+
+
+#3 Ma version
+def f(x):
+    return x**2 - 2
+    
+def df(x):
+    return 2*x
+
+# point de depar
+x0 = 1.5
+# 1ère itération
+x1 = x0 - f(x0)/df(x0)
+print("x1 =", x1)
+# 2ème itération
+x2 = x1 - f(x1)/df(x1)
+print("x2 =", x2)
+# comparaison avec sqrt(2)
+import math
+print("sqrt(2) =", math.sqrt(2))
